@@ -1,0 +1,715 @@
+[
+  {
+    "id": "kora-linen-overshirt",
+    "number": "01",
+    "sku": "KRA-M-01",
+    "name": "Kora Linen Overshirt",
+    "subtitle": "Unbleached flax shacket \u00b7 boxy drape",
+    "description": "Cut from unbleached 190 GSM European-flax linen with natural slub texture. Finished with matte corozo nut buttons, dual chest patch pockets, and a straight split hem designed for humid Indian commutes and evening layering.",
+    "category": "men",
+    "price": 4490,
+    "image": "/images/m1-front.jpg",
+    "backImage": "/images/m1-back.jpg",
+    "fabric": "100% Flax Linen",
+    "gsm": "190 GSM",
+    "fit": "Relaxed boxy",
+    "modelInfo": "183 cm \u00b7 wears size L",
+    "care": [
+      "Machine wash cold inside out",
+      "Line dry in shade",
+      "Warm steam iron if needed"
+    ],
+    "occasions": [
+      "everyday",
+      "office",
+      "travel",
+      "weekend"
+    ],
+    "tags": [
+      "linen",
+      "overshirt",
+      "ecru",
+      "breathable",
+      "summer",
+      "minimal",
+      "layering",
+      "premium"
+    ],
+    "variants": [
+      {
+        "id": "raw-ecru",
+        "name": "Raw Ecru",
+        "hex": "#E8E2D5",
+        "image": "/images/m1-front.jpg",
+        "backImage": "/images/m1-back.jpg"
+      },
+      {
+        "id": "slate-blue",
+        "name": "Slate Blue",
+        "hex": "#667B94",
+        "image": "/images/variants/kora-linen-overshirt-slate-blue.jpg",
+        "backImage": "/images/variants/kora-linen-overshirt-slate-blue-back.jpg"
+      },
+      {
+        "id": "deep-olive",
+        "name": "Deep Olive",
+        "hex": "#5E6352",
+        "image": "/images/variants/kora-linen-overshirt-deep-olive.jpg",
+        "backImage": "/images/variants/kora-linen-overshirt-deep-olive-back.jpg"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 24,
+    "newArrival": true,
+    "onRail": true
+  },
+  {
+    "id": "pleated-gurkha-trouser",
+    "number": "02",
+    "sku": "KRA-M-02",
+    "name": "Pleated Twill Gurkha Trouser",
+    "subtitle": "Double-pleat high rise \u00b7 side buckles",
+    "description": "Structured cotton twill tailored with deep double front pleats and clean brushed-metal waist adjusters so no belt is needed. Tapered straight leg holds a crisp crease through long studio days and evening dinners.",
+    "category": "men",
+    "price": 3890,
+    "image": "/images/m2-front.jpg",
+    "fabric": "100% Cotton Twill",
+    "gsm": "275 GSM",
+    "fit": "High-rise tapered",
+    "modelInfo": "181 cm \u00b7 wears size 32",
+    "care": [
+      "Gentle cold wash",
+      "Hang by waistband",
+      "Do not tumble dry"
+    ],
+    "occasions": [
+      "office",
+      "evening",
+      "everyday"
+    ],
+    "tags": [
+      "trouser",
+      "gurkha",
+      "pleated",
+      "twill",
+      "charcoal",
+      "tailored",
+      "formal",
+      "minimal"
+    ],
+    "variants": [
+      {
+        "id": "charcoal",
+        "name": "Charcoal",
+        "hex": "#333238",
+        "image": "/images/m2-front.jpg"
+      },
+      {
+        "id": "warm-sand",
+        "name": "Warm Sand",
+        "hex": "#C8BFA9",
+        "image": "/images/variants/pleated-gurkha-trouser-warm-sand.jpg"
+      }
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 18,
+    "trending": true,
+    "onRail": true
+  },
+  {
+    "id": "supima-crew-tee",
+    "number": "03",
+    "sku": "KRA-M-03",
+    "name": "Supima Structured Crew Tee",
+    "subtitle": "Heavyweight jersey \u00b7 bound rib neck",
+    "description": "Everyday essential spun from long-staple 240 GSM combed Supima cotton. Built with a dense double-stitched neckline that refuses to ripple or stretch, balanced with a clean drop-shoulder silhouette.",
+    "category": "men",
+    "price": 1990,
+    "image": "/images/m3-front.jpg",
+    "fabric": "100% Supima Cotton",
+    "gsm": "240 GSM",
+    "fit": "Relaxed true-to-size",
+    "modelInfo": "182 cm \u00b7 wears size M",
+    "care": [
+      "Machine wash cold",
+      "Dry flat",
+      "Do not bleach"
+    ],
+    "occasions": [
+      "everyday",
+      "weekend",
+      "travel"
+    ],
+    "tags": [
+      "tee",
+      "tshirt",
+      "supima",
+      "white",
+      "essential",
+      "affordable",
+      "heavyweight",
+      "minimal"
+    ],
+    "variants": [
+      {
+        "id": "off-white",
+        "name": "Off-White",
+        "hex": "#F4F2EC",
+        "image": "/images/m3-front.jpg"
+      },
+      {
+        "id": "cobalt-tint",
+        "name": "Cobalt Mist",
+        "hex": "#6E8AD6",
+        "image": "/images/variants/supima-crew-tee-cobalt-tint.jpg"
+      },
+      {
+        "id": "carbon",
+        "name": "Carbon",
+        "hex": "#2B2A2F",
+        "image": "/images/variants/supima-crew-tee-carbon.jpg"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 42,
+    "trending": true
+  },
+  {
+    "id": "poplin-camp-shirt",
+    "number": "04",
+    "sku": "KRA-M-04",
+    "name": "Brushed Poplin Camp Collar Shirt",
+    "subtitle": "Chalk pinstripe \u00b7 matte pearl buttons",
+    "description": "Airy matte-finished cotton poplin woven with whisper-thin chalk stripes. Tailored with a soft one-piece camp collar and straight hem that wears cleanly untucked on warm coastal afternoons.",
+    "category": "men",
+    "price": 2690,
+    "originalPrice": 3290,
+    "image": "/images/m4-front.jpg",
+    "fabric": "100% Combed Poplin",
+    "gsm": "135 GSM",
+    "fit": "Easy boxy",
+    "modelInfo": "180 cm \u00b7 wears size M",
+    "care": [
+      "Cold wash with mild soap",
+      "Line dry in shade",
+      "Low iron"
+    ],
+    "occasions": [
+      "weekend",
+      "everyday",
+      "travel",
+      "office"
+    ],
+    "tags": [
+      "shirt",
+      "poplin",
+      "camp",
+      "stripe",
+      "blue",
+      "sale",
+      "affordable",
+      "summer"
+    ],
+    "variants": [
+      {
+        "id": "mist-blue",
+        "name": "Mist Blue",
+        "hex": "#8FA5BD",
+        "image": "/images/m4-front.jpg"
+      },
+      {
+        "id": "chalk-ivory",
+        "name": "Chalk Ivory",
+        "hex": "#ECE9E1",
+        "image": "/images/variants/poplin-camp-shirt-chalk-ivory.jpg"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 14
+  },
+  {
+    "id": "handloom-wrap-coat",
+    "number": "05",
+    "sku": "KRA-W-01",
+    "name": "Draped Handloom Wrap Coat",
+    "subtitle": "Unlined cotton-linen \u00b7 removable sash",
+    "description": "Architectural mid-length wrap coat woven in a breathable cotton-linen slub blend. Dropped shoulders, deep welt pockets, and a fluid detachable waist tie transition cleanly from gallery mornings to cool evenings.",
+    "category": "women",
+    "price": 5890,
+    "image": "/images/w1-front.jpg",
+    "backImage": "/images/w1-back.jpg",
+    "fabric": "Cotton-Linen Handloom",
+    "gsm": "230 GSM",
+    "fit": "Fluid oversized",
+    "modelInfo": "171 cm \u00b7 wears size S",
+    "care": [
+      "Dry clean recommended",
+      "Or gentle cold hand wash",
+      "Steam vertically"
+    ],
+    "occasions": [
+      "evening",
+      "office",
+      "travel"
+    ],
+    "tags": [
+      "coat",
+      "wrap",
+      "handloom",
+      "oat",
+      "outerwear",
+      "minimal",
+      "premium",
+      "layering"
+    ],
+    "variants": [
+      {
+        "id": "warm-oat",
+        "name": "Warm Oat",
+        "hex": "#D7CCB8",
+        "image": "/images/w1-front.jpg",
+        "backImage": "/images/w1-back.jpg"
+      },
+      {
+        "id": "espresso",
+        "name": "Espresso",
+        "hex": "#4B3F37",
+        "image": "/images/variants/handloom-wrap-coat-espresso.jpg",
+        "backImage": "/images/variants/handloom-wrap-coat-espresso-back.jpg"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 11,
+    "newArrival": true,
+    "onRail": true
+  },
+  {
+    "id": "wide-leg-linen-pant",
+    "number": "06",
+    "sku": "KRA-W-02",
+    "name": "Tailored Wide-Leg Linen Pant",
+    "subtitle": "Front pintucks \u00b7 concealed hook waist",
+    "description": "Full-length wide trousers cut to fall cleanly over loafers or low sneakers. Constructed with crisp stitched pintucks, a smooth elasticated back waistband, and deep side-seam pockets.",
+    "category": "women",
+    "price": 3490,
+    "image": "/images/w2-front.jpg",
+    "fabric": "100% Washed Linen",
+    "gsm": "185 GSM",
+    "fit": "High-rise wide leg",
+    "modelInfo": "169 cm \u00b7 wears size S",
+    "care": [
+      "Machine wash cold",
+      "Line dry in shade",
+      "Iron slightly damp"
+    ],
+    "occasions": [
+      "office",
+      "everyday",
+      "travel",
+      "weekend"
+    ],
+    "tags": [
+      "trouser",
+      "pant",
+      "linen",
+      "wide-leg",
+      "ecru",
+      "summer",
+      "minimal",
+      "breathable"
+    ],
+    "variants": [
+      {
+        "id": "ecru-stone",
+        "name": "Ecru Stone",
+        "hex": "#DED8CA",
+        "image": "/images/w2-front.jpg"
+      },
+      {
+        "id": "ink-black",
+        "name": "Ink Black",
+        "hex": "#28272B",
+        "image": "/images/variants/wide-leg-linen-pant-ink-black.jpg"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 22,
+    "trending": true
+  },
+  {
+    "id": "asymmetric-poplin-tunic",
+    "number": "07",
+    "sku": "KRA-W-03",
+    "name": "Asymmetric Poplin Tunic Shirt",
+    "subtitle": "Stepped curved hem \u00b7 wide cuffs",
+    "description": "Crisp longline button-down re-proportioned with a slightly stepped back hem and deep architectural cuffs. Wears sharp tucked into trousers or loose over wide-leg linen.",
+    "category": "women",
+    "price": 2990,
+    "image": "/images/w3-front.jpg",
+    "fabric": "100% Organic Cotton Poplin",
+    "gsm": "140 GSM",
+    "fit": "Relaxed longline",
+    "modelInfo": "172 cm \u00b7 wears size S",
+    "care": [
+      "Machine wash cold",
+      "Hang dry",
+      "Warm steam iron"
+    ],
+    "occasions": [
+      "office",
+      "everyday",
+      "evening"
+    ],
+    "tags": [
+      "shirt",
+      "tunic",
+      "poplin",
+      "ivory",
+      "affordable",
+      "minimal",
+      "workwear"
+    ],
+    "variants": [
+      {
+        "id": "crisp-ivory",
+        "name": "Crisp Ivory",
+        "hex": "#F5F3EE",
+        "image": "/images/w3-front.jpg"
+      },
+      {
+        "id": "powder-cobalt",
+        "name": "Powder Cobalt",
+        "hex": "#A9BEF0",
+        "image": "/images/variants/asymmetric-poplin-tunic-powder-cobalt.jpg"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 27,
+    "newArrival": true
+  },
+  {
+    "id": "rib-knit-tank-dress",
+    "number": "08",
+    "sku": "KRA-W-04",
+    "name": "Rib-Knit Sculpted Tank Dress",
+    "subtitle": "Organic cotton rib \u00b7 ankle midi",
+    "description": "Clean column midi dress knitted in medium-weight 250 GSM organic cotton rib that holds structure without clinging. Designed with wide bra-friendly straps and a quiet scoop neckline.",
+    "category": "women",
+    "price": 3290,
+    "originalPrice": 3990,
+    "image": "/images/w4-front.jpg",
+    "fabric": "95% Organic Cotton \u00b7 5% Elastane",
+    "gsm": "250 GSM",
+    "fit": "Skimming column",
+    "modelInfo": "170 cm \u00b7 wears size S",
+    "care": [
+      "Cold gentle cycle",
+      "Reshape and dry flat",
+      "Do not hang wet"
+    ],
+    "occasions": [
+      "evening",
+      "everyday",
+      "weekend",
+      "travel"
+    ],
+    "tags": [
+      "dress",
+      "midi",
+      "rib",
+      "knit",
+      "taupe",
+      "sale",
+      "evening",
+      "minimal"
+    ],
+    "variants": [
+      {
+        "id": "stone-taupe",
+        "name": "Stone Taupe",
+        "hex": "#ABA197",
+        "image": "/images/w4-front.jpg"
+      },
+      {
+        "id": "charcoal",
+        "name": "Charcoal",
+        "hex": "#333238",
+        "image": "/images/variants/rib-knit-tank-dress-charcoal.jpg"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 16
+  },
+  {
+    "id": "boxy-zip-hoodie",
+    "number": "09",
+    "sku": "KRA-S-01",
+    "name": "320 GSM Boxy Zip Hoodie",
+    "subtitle": "Loopback French terry \u00b7 two-way zip",
+    "description": "Heavyweight streetwear shell crafted from dry-hand 320 GSM loopback French terry. Structured double-lined hood with zero drawstring clutter, dropped seams, and a brushed matte two-way zipper.",
+    "category": "streetwear",
+    "price": 4290,
+    "image": "/images/s1-front.jpg",
+    "fabric": "100% Loopback Cotton",
+    "gsm": "320 GSM",
+    "fit": "Boxy cropped",
+    "modelInfo": "182 cm \u00b7 wears size L",
+    "care": [
+      "Wash cold with like colors",
+      "Dry flat in shade",
+      "Close zipper before washing"
+    ],
+    "occasions": [
+      "weekend",
+      "travel",
+      "everyday"
+    ],
+    "tags": [
+      "hoodie",
+      "zip",
+      "streetwear",
+      "terry",
+      "ash",
+      "heavyweight",
+      "boxy",
+      "layering"
+    ],
+    "variants": [
+      {
+        "id": "washed-ash",
+        "name": "Washed Ash",
+        "hex": "#7D7B82",
+        "image": "/images/s1-front.jpg"
+      },
+      {
+        "id": "cobalt-navy",
+        "name": "Cobalt Navy",
+        "hex": "#2D3D66",
+        "image": "/images/variants/boxy-zip-hoodie-cobalt-navy.jpg"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 20,
+    "trending": true,
+    "onRail": true
+  },
+  {
+    "id": "parachute-cargo-pant",
+    "number": "10",
+    "sku": "KRA-S-02",
+    "name": "Garment-Dyed Parachute Cargo",
+    "subtitle": "Articulated knees \u00b7 toggle cuffs",
+    "description": "Crisp water-repellent cotton-nylon cargo trousers built for shifting monsoon weather. Engineered with gusseted bellows pockets, articulated knee darts, and elastic ankle toggles for tapered or wide styling.",
+    "category": "streetwear",
+    "price": 3990,
+    "image": "/images/s2-front.jpg",
+    "fabric": "65% Cotton \u00b7 35% Nylon",
+    "gsm": "165 GSM",
+    "fit": "Wide articulated",
+    "modelInfo": "181 cm \u00b7 wears size M",
+    "care": [
+      "Machine wash cold",
+      "Do not use fabric softener",
+      "Tumble dry low or line dry"
+    ],
+    "occasions": [
+      "weekend",
+      "travel",
+      "everyday"
+    ],
+    "tags": [
+      "cargo",
+      "parachute",
+      "streetwear",
+      "olive",
+      "monsoon",
+      "water-repellent",
+      "utility"
+    ],
+    "variants": [
+      {
+        "id": "mineral-olive",
+        "name": "Mineral Olive",
+        "hex": "#666C5E",
+        "image": "/images/s2-front.jpg"
+      },
+      {
+        "id": "chalk-grey",
+        "name": "Chalk Grey",
+        "hex": "#C4C2BD",
+        "image": "/images/variants/parachute-cargo-pant-chalk-grey.jpg"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 19,
+    "newArrival": true,
+    "onRail": true
+  },
+  {
+    "id": "raglan-work-jacket",
+    "number": "11",
+    "sku": "KRA-S-03",
+    "name": "Heavyweight Raglan Work Jacket",
+    "subtitle": "300 GSM duck canvas \u00b7 triple-stitch",
+    "description": "Unstructured chore silhouette sewn from washed 300 GSM duck canvas with tonal triple-needle flatlock seams and hidden welt pockets. Breaks in naturally over years of everyday studio wear.",
+    "category": "streetwear",
+    "price": 4990,
+    "image": "/images/s3-front.jpg",
+    "fabric": "100% Cotton Duck Canvas",
+    "gsm": "300 GSM",
+    "fit": "Boxy relaxed",
+    "modelInfo": "184 cm \u00b7 wears size L",
+    "care": [
+      "Spot clean or cold wash separately",
+      "Line dry in shade"
+    ],
+    "occasions": [
+      "weekend",
+      "travel",
+      "everyday",
+      "office"
+    ],
+    "tags": [
+      "jacket",
+      "workwear",
+      "canvas",
+      "slate",
+      "streetwear",
+      "premium",
+      "layering",
+      "heavyweight"
+    ],
+    "variants": [
+      {
+        "id": "faded-slate",
+        "name": "Faded Slate",
+        "hex": "#545B64",
+        "image": "/images/s3-front.jpg"
+      },
+      {
+        "id": "ecru-canvas",
+        "name": "Ecru Canvas",
+        "hex": "#E3DDCE",
+        "image": "/images/variants/raglan-work-jacket-ecru-canvas.jpg"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9
+  },
+  {
+    "id": "pigment-panel-tee",
+    "number": "12",
+    "sku": "KRA-S-04",
+    "name": "Pigment-Washed Panel Tee",
+    "subtitle": "260 GSM jersey \u00b7 tonal seam panels",
+    "description": "Cut-and-sew boxy tee defined by architectural tonal seam paneling rather than chest graphics. Enzyme pigment-washed for a lived-in mineral matte finish from day one.",
+    "category": "streetwear",
+    "price": 2290,
+    "originalPrice": 2790,
+    "image": "/images/s4-front.jpg",
+    "fabric": "100% Heavy Cotton Jersey",
+    "gsm": "260 GSM",
+    "fit": "Oversized boxy",
+    "modelInfo": "179 cm \u00b7 wears size M",
+    "care": [
+      "Wash cold separately first wash",
+      "Dry flat in shade"
+    ],
+    "occasions": [
+      "everyday",
+      "weekend",
+      "travel"
+    ],
+    "tags": [
+      "tee",
+      "streetwear",
+      "panel",
+      "bone",
+      "heavyweight",
+      "sale",
+      "affordable",
+      "boxy"
+    ],
+    "variants": [
+      {
+        "id": "bone-stone",
+        "name": "Bone / Stone",
+        "hex": "#D5CFC4",
+        "image": "/images/s4-front.jpg"
+      },
+      {
+        "id": "ink-slate",
+        "name": "Ink / Slate",
+        "hex": "#3A3B42",
+        "image": "/images/variants/pigment-panel-tee-ink-slate.jpg"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 31
+  }
+]
